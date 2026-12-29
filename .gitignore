@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.DS_Store
+# campaign material never belongs here
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.m4a
+*.ogg
+out/
+campaign.json
+words*.json
+cast*.json
+cast*.png
+.env
